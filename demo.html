@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Demostración ficticia · Malla TEC Mejorada</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <main>
+    <p class="notice"><b>Demostración ficticia:</b> no contiene información de estudiantes ni datos oficiales.</p>
+    <label for="carrera">Carrera</label>
+    <select id="carrera"><option>Ingeniería de demostración</option></select>
+    <label for="plan">Plan</label>
+    <select id="plan"><option>Plan ficticio 2026</option></select>
+    <div id="Contenedor_padre">
+      <section data-semestre="1"><h2>Semestre 1</h2>
+        <div id="DE1001" class="window_pg materiaGanada"><h3>Introducción a la Computación</h3><p>3 créditos</p><div id="DE1001_req"></div><div id="DE1001_coreq"></div><div id="DE1001_req_by"><span>DE2001</span></div><div id="DE1001_equiv"></div></div>
+        <div id="MA1001" class="window_pg materiaCurso"><h3>Matemática General</h3><p>4 créditos</p><div id="MA1001_req"></div><div id="MA1001_coreq"></div><div id="MA1001_req_by"><span>DE2002</span></div><div id="MA1001_equiv"></div></div>
+      </section>
+      <section data-semestre="2"><h2>Semestre 2</h2>
+        <div id="DE2001" class="window_pg materiaCurso"><h3>Programación</h3><p>4 créditos</p><div id="DE2001_req"><span>DE1001</span></div><div id="DE2001_coreq"></div><div id="DE2001_req_by"><span>DE3001</span></div><div id="DE2001_equiv"></div></div>
+        <div id="DE2002" class="window_pg materiaPendiente"><h3>Estructuras Discretas</h3><p>3 créditos</p><div id="DE2002_req"><span>MA1001</span></div><div id="DE2002_coreq"></div><div id="DE2002_req_by"><span>DE3001</span></div><div id="DE2002_equiv"></div></div>
+      </section>
+      <section data-semestre="3"><h2>Semestre 3</h2>
+        <div id="DE3001" class="window_pg materiaPendiente"><h3>Algoritmos</h3><p>4 créditos</p><div id="DE3001_req"><span>DE2001</span><span>DE2002</span></div><div id="DE3001_coreq"></div><div id="DE3001_req_by"><span>DE4001</span></div><div id="DE3001_equiv"></div></div>
+        <div id="DE3101" class="window_pg materiaPendiente"><h3>Laboratorio</h3><p>1 crédito</p><div id="DE3101_req"><span>DE1001</span></div><div id="DE3101_coreq"><span>DE3001</span></div><div id="DE3101_req_by"></div><div id="DE3101_equiv"></div></div>
+      </section>
+      <section data-semestre="4"><h2>Semestre 4</h2>
+        <div id="DE4001" class="window_pg materiaPendiente"><h3>Proyecto Integrador</h3><p>4 créditos</p><div id="DE4001_req"><span>DE3001</span></div><div id="DE4001_coreq"></div><div id="DE4001_req_by"></div><div id="DE4001_equiv"></div></div>
+      </section>
+    </div>
+  </main>
+  <script src="extractor.js"></script>
+  <script src="content.js"></script>
+</body>
+</html>
